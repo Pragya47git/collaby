@@ -1,0 +1,123 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Branding Colors */
+:root {
+  --primary: #ff6b00;
+  --secondary: #333;
+  --bg: #fdfdfd;
+}
+
+body {
+  background: var(--bg);
+  color: var(--secondary);
+  padding: 20px;
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.logo {
+  width: 50px;
+}
+
+header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+header h1 span {
+  color: var(--primary);
+}
+
+/* Task Input */
+.task-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-input input,
+.task-input select {
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.task-input button {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.task-input button:hover {
+  background: #e55c00;
+}
+
+/* Task List */
+.tasks h2 {
+  margin-bottom: 10px;
+  color: var(--primary);
+}
+
+#taskList {
+  list-style: none;
+}
+
+.task-item {
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-item span {
+  font-weight: 500;
+}
+
+.task-date {
+  font-size: 12px;
+  color: #777;
+}
+
+.delete-btn {
+  background: #ff3b3b;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #d32f2f;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
